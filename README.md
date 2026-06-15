@@ -36,12 +36,11 @@ Atualmente estou desenvolvendo projetos próprios e acadêmicos, enquanto aprofu
 />
 <img 
     align="left" 
-    alt="MySQL" 
+    alt="Oracle" 
     title="MySQL"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"/>
 <img 
     align="left" 
     alt="HTML"
