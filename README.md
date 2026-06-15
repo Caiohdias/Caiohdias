@@ -73,7 +73,7 @@ Atualmente estou desenvolvendo projetos próprios e acadêmicos, enquanto aprofu
 - C
 
 **Banco de Dados:**
-- MySQL (em aprendizado)
+- Oracle SQL
 
 **Outros conhecimentos:**
 - Lógica de programação
@@ -89,7 +89,7 @@ Atualmente estou desenvolvendo projetos próprios e acadêmicos, enquanto aprofu
 
 🔹 **Sistema de Gerenciamento de Resíduos Orgânicos (Java)**  
 Projeto acadêmico focado em organização e controle de dados  
-👉 Em desenvolvimento (conclusão prevista: Junho)
+👉 Concluído em 05/2026
 
 ---
 
