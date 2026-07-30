@@ -91,10 +91,12 @@ Atualmente estou desenvolvendo projetos próprios e acadêmicos, enquanto aprofu
 
 🔹 **Extrator Inteligente de Notas Fiscais (Python + IA + SQL)**  
 Projeto pessoal. Sistema inteligente de extração de dados fiscais (NF-e) utilizando IA Multimodal para análise visual de documentos e persistência relacional em banco de dados SQL. Automatiza a gestão contábil com alta precisão e eficiência.
+
 👉 Concluído em 07/2026
 
 🔹 **Sistema de Gerenciamento de Resíduos Orgânicos (Java)**  
 Projeto acadêmico focado em organização e controle de dados  
+
 👉 Concluído em 05/2026
 
 ---
